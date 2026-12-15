@@ -1,22 +1,22 @@
 # Skills
 
-Agent skills, in the [Agent Skills](https://agentskills.io) format.
+Agent skills in the [Agent Skills](https://agentskills.io) format.
 
-## Install
+## Install the skills
 
 ```sh
 npx skills add Smintfy/skills
 ```
 
-From a local checkout, run `npx skills add ./` in the repo root.
+To install from a local checkout, run `npx skills add ./` in the repo root.
 
 ## Skills
 
-- [isometric-technical-drawing](skills/isometric-technical-drawing/SKILL.md) draws technical subjects, such as servers, devices and enclosures, as isometric line drawings in SVG. Every point comes from a projection kernel, the drawing takes its colours from the host project, and parts can follow data and animate between states.
+- [isometric-technical-drawing](skills/isometric-technical-drawing/SKILL.md) draws technical subjects, such as servers, devices, and enclosures, as isometric line drawings in SVG. A projection kernel computes every point. The drawing takes its colours from the host project, and its parts can follow data and animate between states.
 
-## Tests
+## Run the tests
 
-The geometry kernel has tests that run on Node 22 or later:
+The tests for the geometry kernel run on Node 22 or later:
 
 ```sh
 node --test test/isometric.test.mjs
